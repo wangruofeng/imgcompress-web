@@ -15,6 +15,8 @@
 
 **Language / 语言 / 語言**: **English** | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md)
 
+Desktop apps · [Native macOS](https://github.com/wangruofeng/imgcompress-macos) · [Windows / macOS (cross-platform)](https://github.com/wangruofeng/imgcompress)
+
 </div>
 
 ---
