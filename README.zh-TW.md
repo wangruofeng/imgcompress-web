@@ -2,7 +2,7 @@
 
 <img src="public/logo.svg" alt="ImgCompress Logo" width="120" height="120" />
 
-# ImgCompress
+# ImgCompress Web
 
 **一個安全、快速、完全在瀏覽器中執行的圖片壓縮工具**
 
@@ -11,11 +11,11 @@
 [![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**🌐 [線上演示](https://img-compress.wangruofeng007.com/) | [GitHub 倉庫](https://github.com/wangruofeng/img-compress)**
+**🌐 [線上演示](https://img-compress.wangruofeng007.com/) | [GitHub 倉庫](https://github.com/wangruofeng/imgcompress-web)**
 
 **語言 / Language**: [English](README.md) | [简体中文](README.zh-CN.md) | **繁體中文**
 
-桌面應用 · [macOS 原生版](https://github.com/wangruofeng/imgcompress-macos) · [Windows / macOS (跨平台版)](https://github.com/wangruofeng/imgcompress)
+桌面應用 · [ImgCompress Native (macOS)](https://github.com/wangruofeng/imgcompress-macos) · [ImgCompress Desktop (Windows / macOS)](https://github.com/wangruofeng/imgcompress-desktop)
 
 </div>
 
@@ -58,8 +58,8 @@
 
 1. **克隆倉庫**
    ```bash
-   git clone https://github.com/wangruofeng/img-compress.git
-   cd img-compress
+   git clone https://github.com/wangruofeng/imgcompress-web.git
+   cd imgcompress-web
    ```
 
 
@@ -122,7 +122,7 @@
 ### 📁 專案結構
 
 ```
-img-compress/
+imgcompress-web/
 ├── components/          # React 元件
 │   ├── Dropzone.tsx    # 檔案上傳元件
 │   ├── Header.tsx      # 頁面標頭
@@ -196,8 +196,8 @@ img-compress/
 
 如有問題或建議，請透過以下方式聯絡：
 
-- 📮 提交 [Issue](https://github.com/wangruofeng/img-compress/issues)
-- 💬 開啟 [Discussion](https://github.com/wangruofeng/img-compress/discussions)
+- 📮 提交 [Issue](https://github.com/wangruofeng/imgcompress-web/issues)
+- 💬 開啟 [Discussion](https://github.com/wangruofeng/imgcompress-web/discussions)
 
 ### 📋 更新日誌
 
@@ -211,8 +211,8 @@ img-compress/
 
 Made with ❤️ by ImgCompress Contributors
 
-<a href="https://github.com/wangruofeng/img-compress/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=wangruofeng/img-compress" alt="Contributors" />
+<a href="https://github.com/wangruofeng/imgcompress-web/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=wangruofeng/imgcompress-web" alt="Contributors" />
 </a>
 
 </div>

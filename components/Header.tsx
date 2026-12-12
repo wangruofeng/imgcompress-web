@@ -28,8 +28,8 @@ const Header: React.FC<HeaderProps> = ({ onShowOnboarding }) => {
           </div>
           <div className="flex items-center gap-2 sm:gap-2.5 ml-auto">
             <div className="hidden md:flex items-center gap-2.5">
-              <a href="https://github.com/wangruofeng/img-compress/blob/main/README.md" target="_blank" rel="noopener noreferrer" className="px-3.5 py-1.5 rounded-full text-[13px] font-medium header-control">{t('documentation')}</a>
-              <a href="https://github.com/wangruofeng/img-compress/" target="_blank" rel="noopener noreferrer" className={flatButtonClass} aria-label="GitHub">
+              <a href="https://github.com/wangruofeng/imgcompress-web/blob/main/README.md" target="_blank" rel="noopener noreferrer" className="px-3.5 py-1.5 rounded-full text-[13px] font-medium header-control">{t('documentation')}</a>
+              <a href="https://github.com/wangruofeng/imgcompress-web/" target="_blank" rel="noopener noreferrer" className={flatButtonClass} aria-label="GitHub">
                 <span
                   aria-hidden="true"
                   className="h-5 w-5 bg-current"

@@ -2,7 +2,7 @@
 
 <img src="public/logo.svg" alt="ImgCompress Logo" width="120" height="120" />
 
-# ImgCompress
+# ImgCompress Web
 
 **A safe, fast, fully browser-based image compression tool**
 
@@ -11,11 +11,11 @@
 [![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**🌐 [Live Demo](https://img-compress.wangruofeng007.com/) | [GitHub Repository](https://github.com/wangruofeng/img-compress)**
+**🌐 [Live Demo](https://img-compress.wangruofeng007.com/) | [GitHub Repository](https://github.com/wangruofeng/imgcompress-web)**
 
 **Language / 语言 / 語言**: **English** | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md)
 
-Desktop apps · [Native macOS](https://github.com/wangruofeng/imgcompress-macos) · [Windows / macOS (cross-platform)](https://github.com/wangruofeng/imgcompress)
+Desktop apps · [ImgCompress Native (macOS)](https://github.com/wangruofeng/imgcompress-macos) · [ImgCompress Desktop (Windows / macOS)](https://github.com/wangruofeng/imgcompress-desktop)
 
 </div>
 
@@ -62,8 +62,8 @@ Switch between Original, Compare, and Compressed. In Compare, the original is on
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/wangruofeng/img-compress.git
-   cd img-compress
+   git clone https://github.com/wangruofeng/imgcompress-web.git
+   cd imgcompress-web
    ```
 
 2. **Install dependencies**
@@ -125,7 +125,7 @@ Switch between Original, Compare, and Compressed. In Compare, the original is on
 ### 📁 Project Structure
 
 ```
-img-compress/
+imgcompress-web/
 ├── components/          # React Components
 │   ├── Dropzone.tsx    # File upload component
 │   ├── Header.tsx      # Page header
@@ -199,8 +199,8 @@ This project is licensed under the [MIT License](LICENSE).
 
 If you have questions or suggestions, please contact us through:
 
-- 📮 Submit an [Issue](https://github.com/wangruofeng/img-compress/issues)
-- 💬 Start a [Discussion](https://github.com/wangruofeng/img-compress/discussions)
+- 📮 Submit an [Issue](https://github.com/wangruofeng/imgcompress-web/issues)
+- 💬 Start a [Discussion](https://github.com/wangruofeng/imgcompress-web/discussions)
 
 ### 📋 Changelog
 
@@ -214,8 +214,8 @@ For detailed changelog, please see [CHANGELOG.md](CHANGELOG.md).
 
 Made with ❤️ by ImgCompress Contributors
 
-<a href="https://github.com/wangruofeng/img-compress/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=wangruofeng/img-compress" alt="Contributors" />
+<a href="https://github.com/wangruofeng/imgcompress-web/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=wangruofeng/imgcompress-web" alt="Contributors" />
 </a>
 
 </div>
