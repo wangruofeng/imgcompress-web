@@ -4,7 +4,7 @@
 
 ## Cloudflare Pages
 
-Cloudflare Pages 项目名为 `img-compress`，生产地址为：
+Cloudflare Pages 项目名为 `imgcompress-web`，生产地址为：
 
 `https://img-compress.wangruofeng007.com/`
 
@@ -12,14 +12,14 @@ Cloudflare Pages 项目名为 `img-compress`，生产地址为：
 
 ```bash
 npm run build:cloudflare
-npx wrangler@latest pages deploy ./dist --project-name=img-compress --branch=main
+npx wrangler@latest pages deploy ./dist --project-name=imgcompress-web --branch=main
 ```
 
 Cloudflare 构建使用 `/` 作为 base，适配自定义域名根路径。
 
 ## GitHub Pages 部署
 
-GitHub Pages 仍使用 `/img-compress/` 子路径构建；推送 `main` 分支会触发现有 GitHub Actions 工作流。
+GitHub Pages 仍使用 `/imgcompress-web/` 子路径构建；推送 `main` 分支会触发现有 GitHub Actions 工作流。
 
 ## 自动部署
 
@@ -41,14 +41,14 @@ GitHub Pages 仍使用 `/img-compress/` 子路径构建；推送 `main` 分支�
 
 3. **查看部署状态**
    - 在仓库的 Actions 标签页查看部署进度
-   - 部署完成后，访问 `https://wangruofeng.github.io/img-compress/`
+   - 部署完成后，访问 `https://wangruofeng.github.io/imgcompress-web/`
 
 ## 本地测试 GitHub Pages 构建
 
 在部署前，可以在本地测试 GitHub Pages 版本的构建：
 
 ```bash
-# 构建 GitHub Pages 版本（使用 /img-compress/ base 路径）
+# 构建 GitHub Pages 版本（使用 /imgcompress-web/ base 路径）
 npm run build
 
 # 预览 GitHub Pages 版本
@@ -57,7 +57,7 @@ npm run preview:gh-pages
 
 ## 配置说明
 
-- **Base Path**: `/img-compress/` - 在 `vite.config.ts` 中配置
+- **Base Path**: `/imgcompress-web/` - 在 `vite.config.ts` 中配置
 - **构建输出**: `dist/` 目录
 - **工作流文件**: `.github/workflows/deploy.yml`
 

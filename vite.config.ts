@@ -5,7 +5,7 @@ import react from '@vitejs/plugin-react';
 export default defineConfig(({ mode, command }) => {
     const env = loadEnv(mode, '.', '');
     // GitHub Pages 使用仓库子路径，Cloudflare Pages 使用自定义域名根路径。
-    const base = mode === 'cloudflare' ? '/' : command === 'build' ? '/img-compress/' : '/';
+    const base = mode === 'cloudflare' ? '/' : command === 'build' ? '/imgcompress-web/' : '/';
     return {
       base,
       server: {

@@ -8,7 +8,7 @@
     "build": "vite build",
     "build:cloudflare": "vite build --mode cloudflare",
     "preview": "vite preview",
-    "preview:gh-pages": "vite preview --base /img-compress/"
+    "preview:gh-pages": "vite preview --base /imgcompress-web/"
   },
   "dependencies": {
     "@jsquash/avif": "^2.1.1",

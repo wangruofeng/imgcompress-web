@@ -33,14 +33,14 @@ The primary deployment target is Cloudflare Pages:
 
 - **Cloudflare Pages**: `https://img-compress.wangruofeng007.com/`
 - **Cloudflare build**: `npm run build:cloudflare` (root `/` base)
-- **Direct deploy**: `npx wrangler@latest pages deploy ./dist --project-name=img-compress --branch=main`
+- **Direct deploy**: `npx wrangler@latest pages deploy ./dist --project-name=imgcompress-web --branch=main`
 
 GitHub Pages remains available as a compatibility deployment:
 
-- **Base Path**: `/img-compress/` (configured in `vite.config.ts`)
+- **Base Path**: `/imgcompress-web/` (configured in `vite.config.ts`)
 - **Workflow**: `.github/workflows/deploy.yml`
 - **Auto-deploy**: Pushes to `main` branch trigger automatic deployment
-- **Online Demo**: https://wangruofeng.github.io/img-compress/
+- **Online Demo**: https://wangruofeng.github.io/imgcompress-web/
 
 See [DEPLOY.md](DEPLOY.md) for detailed deployment instructions.
 
